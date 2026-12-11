@@ -6,6 +6,8 @@
 
 ## 下载
 
+> 手机安装推荐直接用 [Releases](https://github.com/Bai-2008/Hassle-Kam-CN/releases/latest) 页面下载。
+
 | 文件 | 包名 | 说明 |
 | --- | --- | --- |
 | [Hassle-Kam-6.2-CN.apk](Hassle-Kam-6.2-CN.apk) | `com.xpanmode.app.cn` | 主包，桌面名 **Hassle Kam CN**，可与原版同时安装 |
