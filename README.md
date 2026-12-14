@@ -10,8 +10,7 @@
 
 | 文件 | 包名 | 说明 |
 | --- | --- | --- |
-| [Hassle-Kam-7.0-CN.apk](Hassle-Kam-7.0-CN.apk) | `com.xpanmode.app.cn` | 主包，桌面名 **Hassle Kam CN**，可与原版 / 6.2 版同时安装 |
-| [Hassle-Kam-7.0-CN-same-package.apk](Hassle-Kam-7.0-CN-same-package.apk) | `com.xpanmode.app` | 兜底包，保留原包名，只替换 dex；装前需先卸载原版（签名不同） |
+| [Hassle-Kam-7.0-CN.apk](Hassle-Kam-7.0-CN.apk) | `com.xpanmode.app.cn` | 桌面名 **Hassle Kam CN**，可与原版 / 6.2 版同时安装 |
 
 校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。
 
