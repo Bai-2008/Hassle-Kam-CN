@@ -1,2 +1,2 @@
-f6cb66ce44a7cbae8893ac0be37cd81ec903ea03736742a88cbdb96521a40b90  Hassle-Kam-7.0-CN.apk
-bcf7cff7ed6b082c10e7b091e79233e51051cd598955258e8d4f993bf8ca8812  Hassle-Kam-7.0-CN-same-package.apk
+012df586f1f5443d50bf12f439380fa1cd78244f82baaadf2bc53017e30b7bbe  Hassle-Kam-7.0-CN.apk
+de123ac448021fecc2aebacdcbe81af9d529481386a7b9d020ee1506eca24fba  Hassle-Kam-7.0-CN-same-package.apk
