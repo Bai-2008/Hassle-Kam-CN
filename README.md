@@ -35,8 +35,10 @@
 - **去引流**：开屏启动动画里的二维码 / 捐赠引流页整页删除，启动后自动跳到模式选择；设置里的「获取更新」改成「捐赠原作」，Zalo / Telegram 群二维码整块隐藏，只保留一个捐赠二维码
 - **CN3 细节补完**：设置分区标题（拍摄与保存 / 转场效果 / 相框 / 设备 / 色彩 / 操控与音效 / 默认 / 内置）、模式名（连拍 / 扩展 / 快速 / 高质量 / 长曝光 / 超广角 / 长焦 / 广角 / 普通）、滤镜与 LUT 列表名（原图 / 自然 / 人像 / 风光 / 黑白 / 黄金时刻 / 富士胶片 / 徕卡 M9 / vivo 蔡司 / XPAN 正片 / 哈苏电影 / 鲜艳 / 真实色彩 / 超高像素）全部中文化；版本显示改为 `7.0 CN3`
 - **语言选择设置项已砍掉**：设置页的「语言 / LANGUAGE」分区标题和整张语言卡片（自动 / 越南语 / English 选项）不再显示
+- **启动动画里的语言选择也删了**：开屏问好页不再出现语言条，只剩问好语和「完成」按钮
+- **CN4 出厂前全量复查**：直接绘制的非中文串只剩品牌 / 格式 / 符号（HASSELBLAD、XPAN 65:24、X2D II、HQ、RAW、UP、LUNA、mm、✓ 等）；小部件与模式提示里的 `HASSLE CINEMA / REAL COLOR / VIBRANT / ORIGINAL / REAL DETAILS / WIDGETS · HOME SCREEN / ( Without AI )` 也已中文化
 - 包名 `com.xpanmode.app` → `com.xpanmode.app.cn`（只改 Manifest 3 处：package、`DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`、`androidx-startup` authority；Java 类包名与 `ACTION_DIAL_SELECT` 广播字符串保持原样，保证小部件联动不断）
-- 版本号：versionCode 69（高于原版 67，应用内“检查更新”不会误报），versionName `7.0 CN3`
+- 版本号：versionCode 70（高于原版 67，应用内“检查更新”不会误报），versionName `7.0 CN4`
 - 签名：`CN=Xpan-Mode-CN, OU=Personal, O=XpanMode, C=CN`，RSA 4096 / SHA384，v2 + v3
 
 仍保留英文的部分：技术代号（ISO、EV、WB、RAW、DNG、LUT、JPEG、H.264、Camera2、MFNR、ANR、HDR）、品牌与机型（HASSELBLAD、XPAN、X2D II、LUNA、Hassle Cinema、Vibrant、Real Color、Yume.、Zalo、Telegram、ZaloPay）、胶片名（Portra、Ektar、Velvia、Tri-X、CineStill）与路径 `Pictures/Xpan-Mode`。开发者署名里的越南语人名「Đỗ Đạt」按专有名词保留。
