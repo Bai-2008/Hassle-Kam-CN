@@ -32,8 +32,9 @@
 - 语言列表 12 个名称全部改为中文（越南语 / 英语 / 西班牙语 / 俄语 / 阿拉伯语 / 印度尼西亚语 / 马来语 / 中文 / 泰语 / 波斯语 / 日语 / 土耳其语）
 - **强制中文**：`I18n.init()` 固定 `activeLang = VI`（返回原文即中文）、`english=false`、清空其他语言包，不再按系统语言切到英文/西语
 - 删除 85 个非中文 `values-*` 语言资源；`app_name` → `Hassle Kam CN`；6 个小部件名称中文化
+- **去引流**：开屏启动动画里的二维码 / 捐赠引流页整页删除，启动后自动跳到模式选择；设置里的「获取更新」改成「捐赠原作」，Zalo / Telegram 群二维码整块隐藏，只保留一个捐赠二维码
 - 包名 `com.xpanmode.app` → `com.xpanmode.app.cn`（只改 Manifest 3 处：package、`DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`、`androidx-startup` authority；Java 类包名与 `ACTION_DIAL_SELECT` 广播字符串保持原样，保证小部件联动不断）
-- 版本号：versionCode 67（与原版一致，更新检查不会提示升级），versionName `7.0 CN`
+- 版本号：versionCode 68（高于原版 67，应用内“检查更新”不会误报），versionName `7.0 CN2`
 - 签名：`CN=Xpan-Mode-CN, OU=Personal, O=XpanMode, C=CN`，RSA 4096 / SHA384，v2 + v3
 
 仍保留英文的部分：技术代号（ISO、EV、WB、RAW、DNG、LUT、JPEG、H.264、Camera2、MFNR、ANR、HDR）、品牌与机型（HASSELBLAD、XPAN、X2D II、LUNA、Hassle Cinema、Vibrant、Real Color、Yume.、Zalo、Telegram、ZaloPay）、胶片名（Portra、Ektar、Velvia、Tri-X、CineStill）与路径 `Pictures/Xpan-Mode`。开发者署名里的越南语人名「Đỗ Đạt」按专有名词保留。
