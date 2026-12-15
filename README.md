@@ -27,8 +27,9 @@
 
 ## 汉化范围
 
-- **采用官方中文翻译做底**：511 条官方中文全部保留，并修正 `LUNA. 4I` 空格等细节
-- **补齐官方漏翻**：37 条仅英文/越南语有的文案（LUNA.4I 说明、HQ RAW、胶片滤镜说明、XML 项等）按 7.0 CN 的润色版本补译
+- **全量自译，不直接照搬官方中文**：以越南语原文为准，结合界面情境逐条翻译；官方 7.5 自带中文只作为对照参考
+- **沿用 7.0 CN 的润色译文**：429 条与 7.0 相同的文案使用此前打磨过的自然中文；37 条官方漏翻与 82 条 7.5 新增文案另行补译
+- **CN2 重新润色**：官方中文里偏机翻、生硬的句子全部替换为自译版本（611 处 const-string 更新），并保留品牌 / 技术名词
 - **全量中文化**：界面调用用的越南语 key 全部替换成中文（含参数寄存器里的字符串），模式名、滤镜 / LUT 名、设置说明、错误提示、引导页、小部件全部中文
 - **强制中文**：语言初始化固定为基础语言（直接显示中文 key），清空语言包；删除 10 个语言包数据方法（含日 / 韩 / 英 / 西 / 俄等），不再随系统语言切换
 - **语言 UI 已删除**：设置页的「语言 / LANGUAGE」分区与语言卡片不再显示；启动动画语言条不挂载；「选择语言」弹窗不可达
@@ -40,14 +41,14 @@
 - 应用名 → `Hassle Kam CN`；6 个桌面小部件名称中文化
 - **瘦身**：删除全部语言包数据（10 个方法，含各语言 500+ 条翻译）、剥离 dex 调试信息；APK 从官方 7.64 MB 降到 **7.03 MB**
 - 包名 `com.xpanmode.app` → `com.xpanmode.app.cn`（只改 Manifest 的 package 与 `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`；Java 类包名与 `ACTION_DIAL_SELECT` 广播字符串保持原样，小部件联动不断）
-- 版本号：versionCode 73（高于原版 71，也高于 7.0 CN 的 72，可直接覆盖升级），versionName `7.5 CN`
+- 版本号：versionCode 74（高于原版 71、7.0 CN 的 72 与 7.5 CN 的 73，可直接覆盖升级），versionName `7.5 CN2`
 - 签名：`CN=Xpan-Mode-CN, OU=Personal, O=XpanMode, C=CN`，RSA 4096 / SHA384，v2 + v3
 
 仍保留英文的部分：品牌与技术代号（HASSELBLAD、XPAN、X2D II、LUNA、HQ、RAW、UP、LUT、ISP、MFNR、HDR 等）、胶片名（Portra、Ektar、Velvia、Tri-X、CineStill）、水印 / 相框风格文字（`HASSLE KAM.`、`Create your moment`、`HOLIDAY EDITION` 等）与路径 `Pictures/Xpan-Mode`。开发者署名里的越南语人名「Đỗ Đạt」按专有名词保留。
 
 ## 制作方式
 
-apktool 3.0.3 反编译 → 按官方中文表 + 补译替换 smali 字符串 → 打补丁（语言固定、去语言 UI、去引流页）→ 删除语言包方法 → 剥离调试信息 → aapt2 重建 → zipalign → apksigner 重签。
+apktool 3.0.3 反编译 → 按自译中文表替换 smali 字符串 → 打补丁（语言固定、去语言 UI、去引流页）→ 删除语言包方法 → 剥离调试信息 → aapt2 重建 → zipalign → apksigner 重签。
 
 ```bash
 java -jar apktool-cli.jar d Hassle.Kam.7.5.apk -o decoded
@@ -64,7 +65,7 @@ apksigner sign --ks <自己的 keystore> --ks-key-alias <alias> \
 - apksigner 校验通过，证书 `CN=Xpan-Mode-CN`（RSA 4096）
 - 资源条目 186 条，与原包一致
 - dex 经 `dexdump` 解析通过；`zipalign -c` 通过
-- 越南语字符串只剩开发者署名「Đỗ Đạt」；`7.5 CN`、`捐赠原作`、`继续`、`按住启动` 等关键文案已确认在包内
+- 越南语字符串只剩开发者署名「Đỗ Đạt」；`7.5 CN2`、`捐赠原作`、`继续`、`按住启动` 等关键文案已确认在包内
 - 语言列表、语言包方法、设置语言分区均已处理（静态确认）
 
 **未做真机运行验证**（制作环境无真机/模拟器）。如果装上去发现启动动画 / 设置页流程异常，请提供截图或 `adb logcat`。
