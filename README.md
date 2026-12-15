@@ -1,6 +1,6 @@
-# Hassle Kam. 7.0 中文汉化版（CN）
+# Hassle Kam. 7.5 中文汉化版（CN）
 
-基于第三方 APK `Hassle.Kam.7.0.Official.apk`（versionCode 67，原包名 `com.xpanmode.app`）做的**纯中文汉化重签版**。功能代码没有删改，只翻译了文案、禁用多语言切换、改了包名并用自己的证书重签。
+基于第三方 APK `Hassle.Kam.7.5.apk`（versionCode 71，原包名 `com.xpanmode.app`）做的**纯中文汉化重签版**。功能代码没有删改，只翻译了文案、禁用多语言切换、去掉引流页、改了包名并用自己的证书重签。
 
 > ⚠️ 本项目是**第三方闭源应用**的个人汉化副本，仅供本人学习与自用，请勿再分发、请勿商用。与原开发者（CN=Xpan-Mode, C=VN）无关，也未获其授权。
 
@@ -10,58 +10,61 @@
 
 | 文件 | 包名 | 说明 |
 | --- | --- | --- |
-| [Hassle-Kam-7.0-CN.apk](Hassle-Kam-7.0-CN.apk) | `com.xpanmode.app.cn` | 桌面名 **Hassle Kam CN**，可与原版 / 6.2 版同时安装 |
+| [Hassle-Kam-7.5-CN.apk](Hassle-Kam-7.5-CN.apk) | `com.xpanmode.app.cn` | 桌面名 **Hassle Kam CN**，可与原版 / 6.2 / 7.0 版同时安装 |
 
-校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。
+校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。只提供主包，不再生成 same-package 兜底包。
 
-## 7.0 相对 6.2 的新内容（均已汉化）
+## 7.5 相对 7.0 的新内容
 
-- 启动引导页 + Yume. 启动动画（带音效与功能说明）
-- **LUNA.4I** 图像算法、5 种拍摄模式（普通 / HQ / UP / 快速拍摄 / Extensions）
-- **Panorama 全景**：XPAN 65:24 全传感器、超高像素（实验性）
-- **桌面小部件**：XPAN 胶片条、快捷栏、快门拨盘（黑白各一套）
-- 检查更新（从 GitHub 拉取 release）
-- 多语言支持（11 种，语言列表名称已改为中文）
-- 快速拍摄（FAST / 手机 ISP）、Camera2 Extensions（AUTO/HDR）
+- **官方自带中文了**：7.5 内置简体中文 / 日本語等语言包
+- 新增 **4 款圣诞相框** + Luna 新标志相框；相框分 Hasselblad / Luna / 节日三类
+- 实况照片（Live Art）支持全部相框
+- 修复保存照片卡在 13% 的问题；图像处理 / 保存提速 1.5 倍以上
+- 单次最多导入 10 个 3D LUT；取景预览与成片色彩 1:1 一致
+- 适配 Oppo / Samsung 的相机 ID 与 Camera2 读取配置
+- 新增哈苏 X2D II 启动动画（长按电源快门）
+- 全新界面、冬季引导页样片、加入群组页面（已被本汉化版改造成「捐赠原作」）
 
 ## 汉化范围
 
-- **649 条越南语键值全部替换为中文**：复用 6.2 已翻的 322 条，新增翻译 142 条（引导页、更新检查、全景、小部件、LUNA.4I、快速拍摄等），其余为零散界面词
-- 零散英文界面：`Xong`→完成、`Zoom blur`→变焦模糊、`{0} Update`→`{0} 更新`、`App Design…`→`App 设计：…` 等
-- 语言列表 12 个名称全部改为中文（越南语 / 英语 / 西班牙语 / 俄语 / 阿拉伯语 / 印度尼西亚语 / 马来语 / 中文 / 泰语 / 波斯语 / 日语 / 土耳其语）
-- **强制中文**：`I18n.init()` 固定 `activeLang = VI`（返回原文即中文）、`english=false`、清空其他语言包，不再按系统语言切到英文/西语
-- 删除 85 个非中文 `values-*` 语言资源；`app_name` → `Hassle Kam CN`；6 个小部件名称中文化
-- **去引流**：开屏启动动画里的二维码 / 捐赠引流页整页删除，启动后自动跳到模式选择；设置里的「获取更新」改成「捐赠原作」，Zalo / Telegram 群二维码整块隐藏，只保留一个捐赠二维码
-- **CN3 细节补完**：设置分区标题（拍摄与保存 / 转场效果 / 相框 / 设备 / 色彩 / 操控与音效 / 默认 / 内置）、模式名（连拍 / 扩展 / 快速 / 高质量 / 长曝光 / 超广角 / 长焦 / 广角 / 普通）、滤镜与 LUT 列表名（原图 / 自然 / 人像 / 风光 / 黑白 / 黄金时刻 / 富士胶片 / 徕卡 M9 / vivo 蔡司 / XPAN 正片 / 哈苏电影 / 鲜艳 / 真实色彩 / 超高像素）全部中文化；版本显示改为 `7.0 CN3`
-- **语言选择设置项已砍掉**：设置页的「语言 / LANGUAGE」分区标题和整张语言卡片（自动 / 越南语 / English 选项）不再显示
-- **启动动画里的语言选择彻底删除**：语言条不再挂进布局（连框一起没有），完成按钮改为「继续」
-- **CN5 瘦身与清理**：删除无人引用的 `I18nPacks`（1.7 MB 源码）、剥离 dex 调试信息与 Kotlin Metadata、删除 7 个无用资源、关闭 `debuggable`；APK 从 12.23 MB 降到 **10.14 MB**
-- **CN6 文案润色**：按中文表达习惯重写 51 条生硬/直译的描述（设置说明、引导页、模式介绍、错误提示），技术名词（MFNR、ANR、HDR、RAW、LUT、ISP、CCM 等）保留
-- 包名 `com.xpanmode.app` → `com.xpanmode.app.cn`（只改 Manifest 3 处：package、`DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`、`androidx-startup` authority；Java 类包名与 `ACTION_DIAL_SELECT` 广播字符串保持原样，保证小部件联动不断）
-- 版本号：versionCode 72（高于原版 67，应用内“检查更新”不会误报），versionName `7.0 CN6`
+- **采用官方中文翻译做底**：511 条官方中文全部保留，并修正 `LUNA. 4I` 空格等细节
+- **补齐官方漏翻**：37 条仅英文/越南语有的文案（LUNA.4I 说明、HQ RAW、胶片滤镜说明、XML 项等）按 7.0 CN 的润色版本补译
+- **全量中文化**：界面调用用的越南语 key 全部替换成中文（含参数寄存器里的字符串），模式名、滤镜 / LUT 名、设置说明、错误提示、引导页、小部件全部中文
+- **强制中文**：语言初始化固定为基础语言（直接显示中文 key），清空语言包；删除 10 个语言包数据方法（含日 / 韩 / 英 / 西 / 俄等），不再随系统语言切换
+- **语言 UI 已删除**：设置页的「语言 / LANGUAGE」分区与语言卡片不再显示；启动动画语言条不挂载；「选择语言」弹窗不可达
+- **去引流**：
+  - 启动动画结束后的「加入群组 / 捐赠二维码」页已跳过（引导浏览结束后直接进入模式选择）
+  - 设置页「加入群组」按钮改为 **「捐赠原作」**，页面里 Zalo / Telegram 社区两列已移除，只保留捐赠二维码
+  - 设置页「检查更新」行隐藏；保留「更新日志」行
+- **完成 → 继续**：启动动画按钮文案改为「继续」
+- 应用名 → `Hassle Kam CN`；6 个桌面小部件名称中文化
+- **瘦身**：删除全部语言包数据（10 个方法，含各语言 500+ 条翻译）、剥离 dex 调试信息；APK 从官方 7.64 MB 降到 **7.03 MB**
+- 包名 `com.xpanmode.app` → `com.xpanmode.app.cn`（只改 Manifest 的 package 与 `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`；Java 类包名与 `ACTION_DIAL_SELECT` 广播字符串保持原样，小部件联动不断）
+- 版本号：versionCode 73（高于原版 71，也高于 7.0 CN 的 72，可直接覆盖升级），versionName `7.5 CN`
 - 签名：`CN=Xpan-Mode-CN, OU=Personal, O=XpanMode, C=CN`，RSA 4096 / SHA384，v2 + v3
 
-仍保留英文的部分：技术代号（ISO、EV、WB、RAW、DNG、LUT、JPEG、H.264、Camera2、MFNR、ANR、HDR）、品牌与机型（HASSELBLAD、XPAN、X2D II、LUNA、Hassle Cinema、Vibrant、Real Color、Yume.、Zalo、Telegram、ZaloPay）、胶片名（Portra、Ektar、Velvia、Tri-X、CineStill）与路径 `Pictures/Xpan-Mode`。开发者署名里的越南语人名「Đỗ Đạt」按专有名词保留。
+仍保留英文的部分：品牌与技术代号（HASSELBLAD、XPAN、X2D II、LUNA、HQ、RAW、UP、LUT、ISP、MFNR、HDR 等）、胶片名（Portra、Ektar、Velvia、Tri-X、CineStill）、水印 / 相框风格文字（`HASSLE KAM.`、`Create your moment`、`HOLIDAY EDITION` 等）与路径 `Pictures/Xpan-Mode`。开发者署名里的越南语人名「Đỗ Đạt」按专有名词保留。
 
 ## 制作方式
 
-apktool 3.0.3 反编译 → 替换 smali 字符串与资源 → aapt2 重建 → zipalign → apksigner 重签。
+apktool 3.0.3 反编译 → 按官方中文表 + 补译替换 smali 字符串 → 打补丁（语言固定、去语言 UI、去引流页）→ 删除语言包方法 → 剥离调试信息 → aapt2 重建 → zipalign → apksigner 重签。
 
 ```bash
-java -jar apktool-cli.jar d Hassle.Kam.7.0.Official.apk -o decoded
+java -jar apktool-cli.jar d Hassle.Kam.7.5.apk -o decoded
 # 修改 decoded/
 java -jar apktool-cli.jar b decoded -o unsigned.apk
 zipalign -p -f 4 unsigned.apk aligned.apk
 apksigner sign --ks <自己的 keystore> --ks-key-alias <alias> \
   --v1-signing-enabled false --v2-signing-enabled true --v3-signing-enabled true \
-  --min-sdk-version 29 --out Hassle-Kam-7.0-CN.apk aligned.apk
+  --min-sdk-version 29 --out Hassle-Kam-7.5-CN.apk aligned.apk
 ```
 
 ## 已做的静态验证
 
 - apksigner 校验通过，证书 `CN=Xpan-Mode-CN`（RSA 4096）
-- 资源条目 253 条，与原包一致，`public.xml` 保留全部资源 ID（代码里的 R 引用不会错位）
-- 3 个 dex 经 `dexdump` 解析通过；越南语字符串 **0** 条，中文串 870 条
-- zipalign 校验通过
+- 资源条目 186 条，与原包一致
+- dex 经 `dexdump` 解析通过；`zipalign -c` 通过
+- 越南语字符串只剩开发者署名「Đỗ Đạt」；`7.5 CN`、`捐赠原作`、`继续`、`按住启动` 等关键文案已确认在包内
+- 语言列表、语言包方法、设置语言分区均已处理（静态确认）
 
-**未做真机运行验证**（制作环境无真机/模拟器）。原包 `debuggable=true`，有问题可以用 `adb logcat` 抓日志。
+**未做真机运行验证**（制作环境无真机/模拟器）。如果装上去发现启动动画 / 设置页流程异常，请提供截图或 `adb logcat`。
