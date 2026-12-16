@@ -82,15 +82,16 @@ Hassle Kam. 是一款向 **Hasselblad XPan / X2D II** 影像气质致敬的手�
 ## 📲 下载
 
 <p align="center">
-  <a href="https://github.com/Bai-2008/Hassle-Kam-CN/releases/latest">
+  <a href="https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk">
     <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-7.5%20CN2%20APK-2ea44f?style=for-the-badge" alt="下载 7.5 CN2 APK">
   </a>
 </p>
 
 | 版本 | 文件 | 大小 | SHA-256 |
 | :--- | :--- | :---: | :--- |
-| **7.5 CN2 · 稳定版** | [`Hassle-Kam-7.5-CN.apk`](https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk) | 7.03 MB | `e9e99e11977341366371ba0f50df2168d378999df61ded2bcc1964dd043ee3c9` |
+| **7.5 CN2 · 稳定版** | [`Hassle-Kam-7.5-CN.apk`](https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk) | 7.03 MB | `e9e99e11977341366371ba0f50df2168d378999df61ded2bcc1964dd043ee3c9` |
 
+- 镜像加速（第三方）：[gh-proxy.com](https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk) · 备用 [gh-proxy.org](https://gh-proxy.org/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk) · [GitHub 原链](https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk)
 - 校验文件：[SHA256SUMS.txt](https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/SHA256SUMS.txt) · 全部版本见 [Releases](https://github.com/Bai-2008/Hassle-Kam-CN/releases)
 - 版本信息：`versionName 7.5 CN2` / `versionCode 74` · 包名 `com.xpanmode.app.cn` · 桌面名 **Hassle Kam CN**
 - 系统要求：Android 10+（API 29）；与官方原版包名不同，可同时安装
