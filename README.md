@@ -1,5 +1,8 @@
 # Hassle Kam. 7.5 中文汉化版（CN）
 
+> 🧪 **8.0 Noel Beta（源码测试版）**：官方 8.0 APK 尚未发布；已基于新源码编译中文测试包 → [Pre-release v8.0-beta-CN](https://github.com/Bai-2008/Hassle-Kam-CN/releases/tag/v8.0-beta-CN)。下方 7.5 CN2 为当前稳定版。
+
+
 基于第三方 APK `Hassle.Kam.7.5.apk`（versionCode 71，原包名 `com.xpanmode.app`）做的**纯中文汉化重签版**。功能代码没有删改，只翻译了文案、禁用多语言切换、去掉引流页、改了包名并用自己的证书重签。
 
 > ⚠️ 本项目是**第三方闭源应用**的个人汉化副本，仅供本人学习与自用，请勿再分发、请勿商用。与原开发者（CN=Xpan-Mode, C=VN）无关，也未获其授权。
