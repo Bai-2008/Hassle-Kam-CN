@@ -17,6 +17,9 @@
 > **原作者授权中文版**：本仓库的 Hassle Kam. 中文版已获得原作者 **Yume. System / Đỗ Đạt** 授权制作与发布。应用版权归原作者所有；本仓库负责中文翻译、精简推广内容与重新打包。
 
 <p align="center">
+  <a href="https://bai-2008.github.io/Hassle-Kam-CN/"><strong>🌐 访问官网 · 看看这台相机长什么样 →</strong></a>
+</p>
+<p align="center">
   <img src="docs/xpan-65-24.jpg" alt="Hassle Kam. XPAN 65:24 样张" width="100%">
 </p>
 <p align="center"><sub>XPAN 65:24 · 全传感器宽幅 · 应用内置样张</sub></p>
