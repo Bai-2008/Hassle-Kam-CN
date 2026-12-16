@@ -182,4 +182,137 @@
       });
     });
   }
+
+  /* ---------- 自动同步 GitHub 最新 Release（版本信息与镜像下载链接） ---------- */
+  (function () {
+    var versionEls = Array.prototype.slice.call(document.querySelectorAll('[data-release-version]'));
+    var sizeEls = Array.prototype.slice.call(document.querySelectorAll('[data-release-size]'));
+    var shaEls = Array.prototype.slice.call(document.querySelectorAll('[data-release-sha]'));
+    var versionCodeEls = Array.prototype.slice.call(document.querySelectorAll('[data-release-versioncode]'));
+    var downloadEls = Array.prototype.slice.call(document.querySelectorAll('[data-download]'));
+    var checksumEls = Array.prototype.slice.call(document.querySelectorAll('[data-release-checksum]'));
+    if (!versionEls.length && !sizeEls.length && !downloadEls.length) return;
+
+    var API = 'https://api.github.com/repos/Bai-2008/Hassle-Kam-CN/releases/latest';
+    var MIRROR = 'https://gh-proxy.com/';
+    var MIRROR_ALT = 'https://gh-proxy.org/';
+
+    function getVersionLabel(release) {
+      var label = String(release.name || '')
+        .replace(/^Hassle\s*Kam\.?\s*/i, '')
+        .replace(/汉化版|中文版/g, ' ')
+        .replace(/[（）()]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (!label || !/\d/.test(label)) {
+        label = String(release.tag_name || '').replace(/^v/i, '').trim();
+      }
+      return label;
+    }
+
+    function formatSize(bytes) {
+      if (typeof bytes !== 'number' || !isFinite(bytes) || bytes <= 0) return '';
+      var mb = bytes / 1048576;
+      return (mb >= 100 ? mb.toFixed(0) : mb.toFixed(2)) + ' MB';
+    }
+
+    function setText(list, text) {
+      list.forEach(function (el) { el.textContent = text; });
+    }
+
+    function setDownloadHref(kind, url) {
+      downloadEls.forEach(function (el) {
+        if (el.getAttribute('data-download') === kind) el.setAttribute('href', url);
+      });
+    }
+
+    function findVersionCode(body) {
+      var text = String(body || '');
+      var patterns = [
+        /^\s*[-*]\s*versionCode\s*[:：]?\s*(\d+)/im,
+        /versionCode\s*[:：]?\s*(\d+)[^\n]*versionName/i,
+        /versionName[^\n]*versionCode\s*[:：]?\s*(\d+)/i
+      ];
+      for (var i = 0; i < patterns.length; i++) {
+        var m = text.match(patterns[i]);
+        if (m) return m[1];
+      }
+      return '';
+    }
+
+    function applyRelease(release) {
+      if (!release || typeof release !== 'object') return;
+
+      var label = getVersionLabel(release);
+      if (label) setText(versionEls, label);
+
+      var assets = Array.isArray(release.assets) ? release.assets : [];
+      var apks = assets.filter(function (asset) {
+        return asset && /\.apk$/i.test(String(asset.name || ''));
+      });
+      var apk = apks.filter(function (asset) {
+        return !/same[-_ ]?(?:package|pkg)/i.test(String(asset.name || ''));
+      })[0] || apks[0];
+
+      if (apk) {
+        var direct = String(apk.browser_download_url || '');
+        if (/^https:\/\/github\.com\//i.test(direct)) {
+          setDownloadHref('apk', MIRROR + direct);
+          setDownloadHref('apk-alt', MIRROR_ALT + direct);
+          setDownloadHref('apk-direct', direct);
+        }
+
+        var size = formatSize(apk.size);
+        if (size) setText(sizeEls, size);
+
+        var digest = String(apk.digest || '');
+        if (/^sha256:[0-9a-f]{64}$/i.test(digest)) {
+          setText(shaEls, digest.slice(7).toLowerCase());
+        }
+      }
+
+      // versionCode 不在 Release API 的独立字段里，从 Release 说明中读取；
+      // 读不到时隐藏，避免展示写死的旧数字（当前版本说明里写有 versionCode）。
+      var versionCode = findVersionCode(release.body);
+      versionCodeEls.forEach(function (el) {
+        el.hidden = !versionCode;
+        if (versionCode) {
+          el.textContent = '';
+          el.appendChild(document.createTextNode(' · '));
+          var mono = document.createElement('span');
+          mono.className = 'mono';
+          mono.textContent = 'versionCode ' + versionCode;
+          el.appendChild(mono);
+        }
+      });
+
+      var sums = assets.filter(function (asset) {
+        return asset && /^sha256sums\.txt$/i.test(String(asset.name || ''));
+      })[0];
+      if (sums && /^https:\/\/github\.com\//i.test(String(sums.browser_download_url || ''))) {
+        checksumEls.forEach(function (el) {
+          el.setAttribute('href', sums.browser_download_url);
+        });
+      }
+    }
+
+    if (typeof window.fetch !== 'function' || typeof window.AbortController !== 'function') return;
+    var controller = new AbortController();
+    var deadline = window.setTimeout(function () { controller.abort(); }, 8000);
+
+    window.fetch(API, {
+      signal: controller.signal,
+      cache: 'no-store',
+      headers: { Accept: 'application/vnd.github+json' }
+    }).then(function (response) {
+      if (!response.ok) throw new Error('GitHub release API: ' + response.status);
+      return response.json();
+    }).then(function (release) {
+      applyRelease(release);
+    }).catch(function () {
+      // 网络失败 / 限流时保留页面内的静态兜底版本与链接
+    }).then(function () {
+      window.clearTimeout(deadline);
+    });
+  })();
 })();
