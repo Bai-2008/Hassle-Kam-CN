@@ -870,6 +870,9 @@ body.menu-open { overflow: hidden; }
 .download__lead { margin-top: 20px; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.15rem); }
 .download__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
 .download__note { margin-top: 16px; color: var(--dim); font-size: 12px; letter-spacing: .02em; }
+.download__mirror { max-width: 46em; margin-top: 12px; color: var(--dim); font-size: 11.5px; line-height: 1.75; }
+.download__mirror a { padding-bottom: 1px; border-bottom: 1px solid rgba(255, 255, 255, .2); color: rgba(255, 255, 255, .72); transition: color .25s var(--ease), border-color .25s var(--ease); }
+.download__mirror a:hover { border-color: rgba(255, 255, 255, .5); color: #fff; }
 .spec { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; max-width: 880px; margin-top: 44px; border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); }
 .spec div { display: flex; flex-direction: column; gap: 6px; padding: 18px 16px; text-align: left; }
 .spec div + div { border-left: 1px solid var(--line-soft); }
