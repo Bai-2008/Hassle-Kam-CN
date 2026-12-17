@@ -18,6 +18,7 @@
 
 <p align="center">
   <a href="https://bai-2008.github.io/Hassle-Kam-CN/"><strong>🌐 访问官网 · 看看这台相机长什么样 →</strong></a>
+<p align="center">
   <b href="https://github.com/minhdat5122010-dev/XPAN-MODE."><strong>🌐 访问原项目地址 →</strong></b>
 </p>
 <p align="center">
