@@ -4,6 +4,87 @@
 
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- Noel：导航灯串 ---------- */
+  (function () {
+    var holder = document.getElementById('navLights');
+    if (!holder) return;
+    var colors = ['#f4cf8d', '#d94b4f', '#fceccf', '#6cc794'];
+    for (var i = 0; i < 18; i++) {
+      var bulb = document.createElement('i');
+      bulb.style.setProperty('--c', colors[i % colors.length]);
+      bulb.style.setProperty('--d', (i * 0.19).toFixed(2) + 's');
+      holder.appendChild(bulb);
+    }
+  })();
+
+  /* ---------- Noel：飘雪 ---------- */
+  (function () {
+    var canvas = document.getElementById('snow');
+    if (!canvas || !canvas.getContext || reduceMotion) return;
+    if (navigator.connection && navigator.connection.saveData) return;
+
+    var ctx = canvas.getContext('2d');
+    var flakes = [];
+    var width = 0;
+    var height = 0;
+    var last = 0;
+
+    function makeFlake(randomY) {
+      var depth = Math.random();
+      return {
+        x: Math.random() * width,
+        y: randomY ? Math.random() * height : -12,
+        r: 0.7 + depth * 1.9,
+        speed: 12 + depth * 28,
+        drift: (Math.random() - 0.5) * 0.22,
+        sway: 0.15 + Math.random() * 0.55,
+        phase: Math.random() * Math.PI * 2,
+        alpha: 0.26 + Math.random() * 0.56,
+        tone: Math.random() < 0.14 ? '244, 216, 160' : '255, 250, 240'
+      };
+    }
+
+    function rebuild() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var count = Math.max(26, Math.min(96, Math.round(width / 16)));
+      flakes = [];
+      for (var i = 0; i < count; i++) flakes.push(makeFlake(true));
+    }
+
+    function draw(now) {
+      var elapsed = last ? Math.min(48, now - last) : 16;
+      last = now;
+      var dt = elapsed / 1000;
+      ctx.clearRect(0, 0, width, height);
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i];
+        f.y += f.speed * dt;
+        f.x += (f.drift + Math.sin(now / 1700 + f.phase) * f.sway) * dt;
+        if (f.y > height + 12) {
+          f.y = -12;
+          f.x = Math.random() * width;
+        }
+        if (f.x < -12) f.x = width + 12;
+        else if (f.x > width + 12) f.x = -12;
+        ctx.globalAlpha = f.alpha;
+        ctx.fillStyle = 'rgb(' + f.tone + ')';
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      window.requestAnimationFrame(draw);
+    }
+
+    rebuild();
+    window.addEventListener('resize', rebuild, { passive: true });
+    window.requestAnimationFrame(draw);
+  })();
+
   /* ---------- 导航：滚动状态 ---------- */
   var nav = document.getElementById('nav');
   if (nav) {

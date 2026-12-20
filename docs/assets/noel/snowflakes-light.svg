@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <g fill="none" stroke="#f3e4c8" stroke-width="1" stroke-linecap="round" opacity=".32">
+    <g transform="translate(50 52)">
+      <path d="M0-15V15M-13-7.5L13 7.5M-13 7.5L13-7.5"/>
+      <path d="M0-9l-3.2-3.2M0-9l3.2-3.2M0 9l-3.2 3.2M0 9l3.2 3.2M-7.8 0l-3.2-3.2M-7.8 0l-3.2 3.2M7.8 0l3.2-3.2M7.8 0l3.2 3.2"/>
+    </g>
+    <g transform="translate(214 190) scale(.82)">
+      <path d="M0-15V15M-13-7.5L13 7.5M-13 7.5L13-7.5"/>
+      <path d="M0-9l-3.2-3.2M0-9l3.2-3.2M0 9l-3.2 3.2M0 9l3.2 3.2M-7.8 0l-3.2-3.2M-7.8 0l-3.2 3.2M7.8 0l3.2-3.2M7.8 0l3.2 3.2"/>
+    </g>
+    <g transform="translate(242 58) scale(.4)">
+      <path d="M0-15V15M-13-7.5L13 7.5M-13 7.5L13-7.5"/>
+      <path d="M0-9l-3.2-3.2M0-9l3.2-3.2M0 9l-3.2 3.2M0 9l3.2 3.2M-7.8 0l-3.2-3.2M-7.8 0l-3.2 3.2M7.8 0l3.2-3.2M7.8 0l3.2 3.2"/>
+    </g>
+  </g>
+  <g fill="#f3e4c8" opacity=".28">
+    <circle cx="104" cy="128" r="1.2"/>
+    <circle cx="146" cy="56" r="1"/>
+    <circle cx="56" cy="228" r="1.1"/>
+    <circle cx="258" cy="256" r=".9"/>
+    <circle cx="164" cy="252" r=".8"/>
+    <circle cx="20" cy="164" r=".9"/>
+  </g>
+</svg>

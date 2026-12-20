@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hassle Kam. 中文版 — 把一台哈苏风格的专业相机，装进手机</title>
-<meta name="description" content="Hassle Kam. 原作者授权中文版：XPAN 65:24 宽幅、X2D II 4:3、LUNA.4I 影像算法、17 款滤镜与 3D LUT、电影感相框、桌面小部件。Android 10+。">
-<meta name="theme-color" content="#000000">
-<meta property="og:title" content="Hassle Kam. 中文版">
-<meta property="og:description" content="把一台哈苏风格的专业相机，装进手机。XPAN 65:24 · X2D II 4:3 · LUNA.4I · 17 款滤镜与 3D LUT。">
+<title>Hassle Kam. 中文版 · Noel 圣诞主题 — 把一台哈苏风格的专业相机，装进手机</title>
+<meta name="description" content="Hassle Kam. 原作者授权中文版：XPAN 65:24 宽幅、X2D II 4:3、LUNA.4I 影像算法、17 款滤镜与 3D LUT、电影感相框、桌面小部件。Noel 圣诞限定主题。Android 10+。">
+<meta name="theme-color" content="#04130d">
+<meta property="og:title" content="Hassle Kam. 中文版 · Noel 圣诞主题">
+<meta property="og:description" content="把一台哈苏风格的专业相机，装进手机。XPAN 65:24 · X2D II 4:3 · LUNA.4I · 17 款滤镜与 3D LUT。Noel 圣诞限定主题。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:url" content="https://bai-2008.github.io/Hassle-Kam-CN/">
@@ -17,21 +17,22 @@
 <meta name="twitter:title" content="Hassle Kam. 中文版">
 <meta name="twitter:description" content="把一台哈苏风格的专业相机，装进手机。原作者授权中文版。">
 <link rel="canonical" href="https://bai-2008.github.io/Hassle-Kam-CN/">
-<link rel="icon" type="image/png" href="assets/icon.png">
-<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="icon" type="image/png" href="assets/icon-noel.png">
+<link rel="apple-touch-icon" href="assets/icon-noel.png">
 <link rel="preload" as="image" href="assets/photos/xpan-hero.jpg">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=noel-2026">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
+<canvas class="snow" id="snow" aria-hidden="true"></canvas>
 
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a class="brand" href="#top" aria-label="Hassle Kam. 中文版，回到首页">
-      <img class="brand__mark" src="assets/icon.png" width="28" height="28" alt="" aria-hidden="true" decoding="async">
+      <img class="brand__mark" src="assets/icon-noel.png" width="28" height="28" alt="" aria-hidden="true" decoding="async">
       <span class="brand__text">Hassle Kam.</span>
-      <span class="brand__badge">中文版</span>
+      <span class="brand__badge">Noel 圣诞版</span>
     </a>
     <nav class="nav__links" aria-label="页面导航">
       <a href="#xpan">影像</a>
@@ -49,6 +50,7 @@
       </button>
     </div>
   </div>
+  <div class="nav__lights" id="navLights" aria-hidden="true"></div>
 </header>
 
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="导航菜单" aria-hidden="true">
@@ -73,8 +75,12 @@
   <!-- ============ HERO ============ -->
   <section class="hero" id="top">
     <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__ornaments" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
     <div class="wrap">
       <div class="hero__copy">
+        <p class="hero__holiday">Merry Christmas <span>·</span> 圣诞限定版</p>
         <p class="hero__pill"><span class="dot" aria-hidden="true"></span>原作者授权中文版<span class="sep">·</span><span data-release-version>8.0 Noel CN</span></p>
         <h1 class="hero__title">
           <span class="line">把一台哈苏风格的</span>
@@ -95,6 +101,7 @@
           <li><span data-release-size>15.33 MB</span></li>
           <li>全中文界面</li>
           <li>可与原版共存</li>
+          <li>Noel 圣诞限定</li>
         </ul>
       </div>
 
@@ -401,7 +408,7 @@
       </div>
 
       <div class="frame-tags reveal" aria-label="相框类别">
-        <span>HASSELBLAD 经典</span><span>Luna</span><span>节日限定</span>
+        <span>HASSELBLAD 经典</span><span>Luna</span><span>圣诞限定</span>
       </div>
 
       <div class="frames-grid reveal" aria-label="应用内置相框样张">
@@ -490,7 +497,7 @@
   <section class="section section--dark download" id="download">
     <div class="wrap">
       <div class="download__inner reveal">
-        <img class="download__icon" src="assets/icon.png" width="112" height="112" alt="Hassle Kam CN 应用图标" loading="lazy" decoding="async">
+        <img class="download__icon" src="assets/icon-noel.png" width="112" height="112" alt="Hassle Kam CN 圣诞版应用图标" loading="lazy" decoding="async">
         <p class="eyebrow eyebrow--center">原作者授权中文版</p>
         <h2 class="download__title">现在，把哈苏的仪式感<br>带进口袋。</h2>
         <p class="download__lead">Hassle Kam. <span data-release-version>8.0 Noel CN</span> · Android 10+ · <span data-release-size>15.33 MB</span></p>
@@ -519,6 +526,17 @@
     </div>
   </section>
 
+  <!-- ============ NOEL ============ -->
+  <section class="noel-band" aria-labelledby="noelBandTitle">
+    <div class="wrap">
+      <div class="noel-band__inner reveal">
+        <p class="noel-band__kicker"><span aria-hidden="true">✦</span>Noel Edition<span aria-hidden="true">✦</span></p>
+        <h2 class="noel-band__title" id="noelBandTitle">Merry Christmas</h2>
+        <p class="noel-band__sub">圣诞快乐 <span>·</span> 愿每一帧，都有冬天的光。</p>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="footer">
@@ -526,7 +544,7 @@
     <div class="footer__top">
       <div class="footer__brand">
         <a class="brand" href="#top" aria-label="回到首页">
-          <img class="brand__mark" src="assets/icon.png" width="28" height="28" alt="" aria-hidden="true" decoding="async">
+          <img class="brand__mark" src="assets/icon-noel.png" width="28" height="28" alt="" aria-hidden="true" decoding="async">
           <span class="brand__text">Hassle Kam.</span>
         </a>
         <p>把一台哈苏风格的专业相机，装进手机。</p>
@@ -561,12 +579,12 @@
     </div>
 
     <div class="footer__bottom">
-      <span>© 2026 Hassle Kam. 中文版</span>
+      <span>© 2026 Hassle Kam. 中文版 · Noel Edition</span>
       <span>原作者授权 · 由爱好者维护</span>
     </div>
   </div>
 </footer>
 
-<script src="site.js" defer></script>
+<script src="site.js?v=noel-2026" defer></script>
 </body>
 </html>
