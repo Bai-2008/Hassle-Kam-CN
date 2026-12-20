@@ -14,14 +14,23 @@
 <meta property="og:site_name" content="Hassle Kam. 中文版">
 <meta property="og:image" content="https://bai-2008.github.io/Hassle-Kam-CN/assets/photos/xpan-hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hassle Kam. 中文版">
-<meta name="twitter:description" content="把一台哈苏风格的专业相机，装进手机。原作者授权中文版。">
+<meta name="twitter:title" content="Hassle Kam. 8.0 Noel 中文版 · AI HDR / LUNA.FR">
+<meta name="twitter:description" content="8.0 带来 LUNA.4I AI HDR、LUNA.FR 实时构图、光圈星芒、X2D II 16:9 / 100MP，以及 11 款应用图标。">
 <link rel="canonical" href="https://bai-2008.github.io/Hassle-Kam-CN/">
 <link rel="icon" type="image/png" href="assets/icon-noel.png">
 <link rel="apple-touch-icon" href="assets/icon-noel.png">
 <link rel="preload" as="image" href="assets/photos/xpan-hero.jpg">
+<link rel="preload" as="script" href="site.js?v=noel-8.0" fetchpriority="high">
 <link rel="stylesheet" href="site.css?v=noel-8.0">
-<script>document.documentElement.classList.add('js');</script>
+<script>
+  document.documentElement.classList.add('js');
+  setTimeout(function () {
+    if (!document.documentElement.classList.contains('site-ready')) {
+      document.documentElement.classList.remove('js');
+    }
+  }, 5000);
+</script>
+<script src="site.js?v=noel-8.0" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -731,6 +740,5 @@
   </div>
 </footer>
 
-<script src="site.js?v=noel-2026" defer></script>
 </body>
 </html>
