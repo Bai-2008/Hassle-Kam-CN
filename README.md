@@ -2,12 +2,12 @@
 
 <p align="center">
   <strong>把一台哈苏风格的专业相机，装进你的手机。</strong><br>
-  <sub>XPAN 65:24 宽幅 · X2D II 4:3 · LUNA.4I 影像算法 · 胶片色彩与 3D LUT · 电影感相框</sub>
+  <sub>XPAN 65:24 宽幅 · X2D II 4:3 / 16:9 · LUNA.4I AI HDR · LUNA.FR 构图助手 · 光圈星芒 · 胶片色彩与 3D LUT</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/Bai-2008/Hassle-Kam-CN/releases/latest">
-    <img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88-7.5%20CN2-1f6feb?style=for-the-badge" alt="最新版：7.5 CN2">
+    <img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88-8.0%20Noel%20CN-1f6feb?style=for-the-badge" alt="最新版：8.0 Noel CN">
   </a>
   <img src="https://img.shields.io/badge/%E5%8E%9F%E4%BD%9C%E8%80%85%E6%8E%88%E6%9D%83-%E4%B8%AD%E6%96%87%E7%89%88-2ea44f?style=for-the-badge" alt="原作者授权中文版">
   <img src="https://img.shields.io/badge/Android-10%2B-3ddc84?style=for-the-badge" alt="Android 10+">
@@ -36,12 +36,15 @@ Hassle Kam. 是一款向 **Hasselblad XPan / X2D II** 影像气质致敬的手�
 
 ## 🖤 质感与影像亮点
 
-- **双机身 · 双气质**：XPan 极简界面与 X2D II 哈苏机身界面一键切换。X2D II 提供苔绿色机身、H 标识与拨轮；长按电源快门即可播放 X2D II 开机动画，镜头切换也有独立转场动效。
+- **双机身 · 双气质**：XPan 极简界面与 X2D II 哈苏机身界面一键切换。X2D II 提供 4:3 / 16:9 画幅、苔绿色机身、H 标识与拨轮；长按电源快门即可播放 X2D II 开机动画，镜头切换也有独立转场动效。
 - **XPan 65:24 宽画幅**：原生全传感器 65:24 取景与直出，不是后期简单裁切；另支持超高像素全景（实验性）。宽画幅自带电影分镜般的叙事感。
-- **LUNA.4I 影像引擎**：在多帧合成、降噪、细节增强与 AI 色彩之间取得平衡，让日常随手拍也拥有扎实的质感；提供 **Hassle Cinema / Vibrant / Real Color** 三种 AI 色彩风格。
-- **胶片滤镜与 3D LUT**：内置自然、人像、风光、黑白、黄金时刻、富士胶片、徕卡 M9、vivo 蔡司等风格，以及 Portra / Ektar / Velvia / Tri-X / CineStill 胶片模拟；支持导入 `.cube` 3D LUT，单次最多 10 个，取景预览与成片色彩 1:1 一致。
+- **LUNA.4I AI HDR 影像引擎**：多曝光 AI HDR 常驻 XPAN / X2D II 各模式，保留强光灯泡、白底文字与暗部细节；提供 **Hassle Cinema / Vibrant / Real Color** 三种 AI 色彩风格。
+- **LUNA.FR 构图助手与光圈星芒**：实时识别主体、推荐拍摄角度并给出 AI 色彩建议，人像优先推荐 vivo 蔡司；光圈模拟支持 f/1.48–f/4 四档与 6–12 道光学星芒（60 FPS）。
+- **AI 按键快捷操作**：音量加切换光圈、音量减拍照、长按音量减开启 LUNA.FR；配合 X2D II 机械快门手感使用。
+- **胶片滤镜与 3D LUT**：内置自然、人像、风光、黑白、黄金时刻、富士胶片、徕卡 M9、vivo 蔡司、vivo 胶片等风格，以及 Portra / Ektar / Velvia / Tri-X / CineStill 胶片模拟；支持导入 `.cube` 3D LUT，单次最多 10 个，取景预览与成片色彩 1:1 一致。
 - **完整的拍摄模式**：普通、HQ、HQ RAW、UP、快速拍摄、Night ART、Live Art、双曝光、XPAN 全景——从随手记录到严肃创作都能覆盖。
-- **相框与水印**：Hasselblad 经典、参数条、Luna 新标志、4 款圣诞限定相框，共三大类别；Live Art 实况照片同样适用。
+- **相框与水印**：Hasselblad 经典、参数条、Luna 新标志、5 款圣诞限定相框，共三大类别；Live Art 实况照片同样适用。
+- **11 款应用图标**：默认图标 + 10 款 Noel 限定图标，可在引导页或设置中切换。
 - **声音、触感与仪式感**：Yume. 启动动画、X2D II 开机动画、机械快门 / 对焦 / 定时器音效与震动反馈，按下快门有真实的「仪式感」。
 - **桌面小部件**：XPAN 胶片条、快捷栏、快门拨盘，黑白各一套共 6 款，把哈苏的机械质感放到主屏幕上。
 - **专业可控**：自动识别手机可用物理镜头（广角 / 主摄 / 长焦）；支持手动对焦 / 曝光补偿 / 快门 / ISO（视机型）、RAW（DNG）、最高分辨率 JPEG（质量 100）与完整 EXIF；照片保存至 `Pictures/Xpan-Mode`。
@@ -53,7 +56,7 @@ Hassle Kam. 是一款向 **Hasselblad XPan / X2D II** 影像气质致敬的手�
 | 普通 | LUNA.4I 日常拍摄，自动优化光影、降噪与色彩（可选 Extensions / RAW 1× HDR+ / Burst） |
 | HQ | 多帧合成，画面更纯净、细节更扎实 |
 | HQ RAW | 在 HQ 基础上额外保存 RAW（DNG） |
-| UP | 超高像素输出，适合大尺寸作品 |
+| UP | 超高像素输出，适合大尺寸作品（X2D II 4:3 支持 100MP 插值） |
 | 快速拍摄 | 直接调用手机 ISP，按下即拍、超低延迟 |
 | Night ART | 长曝光光轨 / 弱光合成，拍夜景与手持长曝光 |
 | Live Art | 普通照片附带约 3 秒动态（实况照片） |
@@ -84,36 +87,39 @@ Hassle Kam. 是一款向 **Hasselblad XPan / X2D II** 影像气质致敬的手�
 ## 📲 下载
 
 <p align="center">
-  <a href="https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk">
-    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-7.5%20CN2%20APK-2ea44f?style=for-the-badge" alt="下载 7.5 CN2 APK">
+  <a href="https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v8.0-CN/Hassle-Kam-8.0-Noel-CN.apk">
+    <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-8.0%20Noel%20CN%20APK-2ea44f?style=for-the-badge" alt="下载 8.0 Noel CN APK">
   </a>
 </p>
 
 | 版本 | 文件 | 大小 | SHA-256 |
 | :--- | :--- | :---: | :--- |
-| **7.5 CN2 · 稳定版** | [`Hassle-Kam-7.5-CN.apk`](https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk) | 7.03 MB | `e9e99e11977341366371ba0f50df2168d378999df61ded2bcc1964dd043ee3c9` |
+| **8.0 Noel CN · 稳定版** | [`Hassle-Kam-8.0-Noel-CN.apk`](https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v8.0-CN/Hassle-Kam-8.0-Noel-CN.apk) | 15.33 MB | `2d63780e3e8e7e015e6b970872e767b02ba1f49867a393549897a6b063916d71` |
 
-- 镜像加速（第三方）：[gh-proxy.com](https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk) · 备用 [gh-proxy.org](https://gh-proxy.org/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk) · [GitHub 原链](https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/Hassle-Kam-7.5-CN.apk)
-- 校验文件：[SHA256SUMS.txt](https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v7.5-CN/SHA256SUMS.txt) · 全部版本见 [Releases](https://github.com/Bai-2008/Hassle-Kam-CN/releases)
-- 版本信息：`versionName 7.5 CN2` / `versionCode 74` · 包名 `com.xpanmode.app.cn` · 桌面名 **Hassle Kam CN**
+- 镜像加速（第三方）：[gh-proxy.com](https://gh-proxy.com/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v8.0-CN/Hassle-Kam-8.0-Noel-CN.apk) · 备用 [gh-proxy.org](https://gh-proxy.org/https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v8.0-CN/Hassle-Kam-8.0-Noel-CN.apk) · [GitHub 原链](https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v8.0-CN/Hassle-Kam-8.0-Noel-CN.apk)
+- 校验文件：[SHA256SUMS.txt](https://github.com/Bai-2008/Hassle-Kam-CN/releases/download/v8.0-CN/SHA256SUMS.txt) · 全部版本见 [Releases](https://github.com/Bai-2008/Hassle-Kam-CN/releases)
+- 版本信息：`versionName 8.0 Noel CN` / `versionCode 76` · 包名 `com.xpanmode.app.cn` · 桌面名 **Hassle Kam CN**
 - 系统要求：Android 10+（API 29）；与官方原版包名不同，可同时安装
-- 签名：自有证书 `CN=Xpan-Mode-CN`（RSA 4096，v2 + v3），可直接覆盖旧的中文版
+- 签名：自有证书 `CN=Xpan-Mode-CN`（RSA 4096，APK Signature Scheme v2），可直接覆盖旧的中文版
 
-## 🆕 最近更新 · 7.5
+## 🆕 最近更新 · 8.0 Noel
 
-- **4 款圣诞限定相框** + **Luna 新标志**；相框分为 Hasselblad / Luna / 节日三类，Live Art 支持全部相框
-- 修复保存照片卡在 13% 的问题，图像处理与保存速度提升 1.5 倍以上
-- 单次最多导入 10 个 3D LUT；取景预览与成片色彩 1:1 一致
-- 适配 Oppo / Samsung 相机 ID 与 Camera2 读取配置
-- 全新界面与冬季引导页、X2D II 启动动画
+- **LUNA.4I AI HDR 常驻全模式**：强光灯泡、白底文字和暗部细节一起保留
+- **LUNA.FR 实时构图助手**与 **光圈星芒模拟**（f/1.48–f/4，6–12 道光学星芒，60 FPS）
+- **X2D II** 新增 16:9 画幅与苔绿色机身，100MP 插值高像素回归；优化 OPPO / Samsung Camera2 兼容
+- **5 款圣诞相框**、**11 款应用图标**、全新 Noel 启动动画（互动飘雪）
+- **LUNA Zoom SR** 离线超分与暗部 AI 降噪
+- 应用内「检查更新」恢复，改为从本仓库最新正式 Release 检查，并优先通过镜像加速
 
 ## 🀄 中文版做了什么
 
-- **全量中文**：以越南语原文为准、结合界面情景逐条重译，而非照搬官方中文。另外，品牌 / 技术名词保留英文。
+- **全量中文**：中文包共 **767 条**；沿用 7.5 的逐条自译并补译 8.0 新增文案，而非照搬官方中文。品牌 / 技术名词保留英文。
 - **单语言支持**：设置里的语言选择、启动动画语言条全部移除，应用不再随系统语言切换。
-- **去推广**：启动动画结束后的入群 / 捐赠二维码页不再出现，直接进入模式选择；设置顶部按钮改为 **「捐赠原作」**，仅保留捐赠二维码（Zalo / Telegram 群二维码不再显示）；设置里的「检查更新」入口隐藏。
-- **体验细节**：启动动画按钮「完成」→ **「继续」**；应用名、6 个小部件名、滤镜 / 模式 / 镜头的显示名中文化；滤镜内部名保留英文，避免保存和 AI 识别出错。
-- **更轻**：移除其他语言包与调试信息，7.64 MB → **7.03 MB**。
+- **支持原作**：设置顶部按钮与支持页标题统一为 **「支持原作」**；支持页恢复 Zalo / Telegram 群二维码，同时保留捐赠二维码与 TikTok / 抖音关注入口。
+- **引导不引流**：启动动画结束后的入群 / 支持二维码页仍然跳过，直接进入模式选择；语言设置与启动语言条继续移除。
+- **检查更新**：设置里的「检查更新」与启动自动检查恢复；从本仓库最新正式 Release 读取版本、日志与 APK，检查 API 与 APK 下载优先走 gh-proxy 镜像。后续发版请在 Release 正文保留 `- versionCode N`。
+- **体验细节**：启动动画按钮「完成」→ **「继续」**；应用名、6 个小部件名、滤镜 / 模式 / 镜头显示名中文化；8.0 的 AI HDR、LUNA.FR、AI 按键、应用图标等界面全部补译，滤镜内部名保留英文，避免保存和 AI 识别出错。
+- **体积**：官方 8.0 新增启动动画视频、应用图标与 AI 模型素材，APK 约 **15.33 MB**（7.5 为 7.03 MB）；其他语言包与调试信息仍移除。
 
 ## 🙏 致谢
 
