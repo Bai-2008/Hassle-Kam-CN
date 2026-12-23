@@ -333,9 +333,16 @@
       var apks = assets.filter(function (asset) {
         return asset && /\.apk$/i.test(String(asset.name || ''));
       });
+      // Only the regular build may drive the website download buttons.
+      // Releases can also carry compatibility builds for other package names
+      // (Fineasy-PackageName-…, MeituMeiyan-PackageName-…, same-package) and
+      // site-local experiments (AI+, HDRfix).  Never pick one of those just
+      // because it is first in the release asset list.
       var apk = apks.filter(function (asset) {
-        return !/same[-_ ]?(?:package|pkg)/i.test(String(asset.name || ''));
-      })[0] || apks[0];
+        var name = String(asset.name || '');
+        return /^Hassle-Kam-.*-CN\.apk$/i.test(name) &&
+          !/(?:package[-_ ]?name|same[-_ ]?(?:package|pkg)|AI\+|AIplus|HDRfix)/i.test(name);
+      })[0];
 
       if (apk) {
         var direct = String(apk.browser_download_url || '');
